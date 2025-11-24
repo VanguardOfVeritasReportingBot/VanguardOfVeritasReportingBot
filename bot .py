@@ -10,7 +10,7 @@ from telegram.ext import (
     filters,
 )
 
-TOKEN = "8579638880:AAEbArjGwhoY6eihdxiYYBpgyibejmV4O7s"
+TOKEN = os.getenv("TOKEN")
 
 # Make sure media folder exists
 MEDIA_DIR = "media"
